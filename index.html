@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Burç Kafası Analytics — Yerel Masaüstü Video Analiz ve Taslak Aracı</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="./index.html">Burç Kafası <span class="gold">Analytics</span></a>
+      <nav class="nav" aria-label="Ana gezinme">
+        <a href="./index.html" aria-current="page">Genel Bakış</a>
+        <a href="./terms.html">Kullanım Koşulları</a>
+        <a href="./privacy.html">Gizlilik</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Windows Masaüstü · TikTok Test (Sandbox) Aşaması</p>
+        <h1>Videolarının performansını tek ekranda gör.</h1>
+        <p class="lead">Burç Kafası Analytics, kendi yetkili sosyal medya hesaplarına ait video performansını salt okunur incelemek ve yerel içerik taslakları hazırlamak için geliştirilen masaüstü aracıdır.</p>
+        <div class="pills" aria-label="Temel özellikler">
+          <span>TikTok analizi</span>
+          <span>Yerel depolama</span>
+          <span>TikTok test sürümü</span>
+        </div>
+      </div>
+      <figure class="hero-art" aria-label="Yıldız haritası ve video analiz grafiği illüstrasyonu">
+        <svg viewBox="0 0 360 240" width="360" height="240" role="img" aria-label="Takımyıldız ve yükselen analiz çubukları">
+          <defs>
+            <linearGradient id="gBar" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#f5d993"/>
+              <stop offset="100%" stop-color="#c99a45" stop-opacity="0.2"/>
+            </linearGradient>
+          </defs>
+          <rect x="1" y="1" width="358" height="238" rx="18" fill="#0d162c" stroke="#e8c67a" stroke-opacity="0.28"/>
+          <circle cx="248" cy="86" r="64" fill="none" stroke="#e8c67a" stroke-opacity="0.18" stroke-dasharray="3 5"/>
+          <circle cx="248" cy="86" r="38" fill="none" stroke="#e8c67a" stroke-opacity="0.24"/>
+          <polyline points="42,158 98,128 148,140 204,88 258,100 314,52" fill="none" stroke="#e8c67a" stroke-width="1.6" stroke-opacity="0.85"/>
+          <g fill="#f4efe4">
+            <circle cx="42" cy="158" r="3.5"/><circle cx="98" cy="128" r="3"/><circle cx="148" cy="140" r="3"/>
+            <circle cx="204" cy="88" r="4" fill="#f5d993"/><circle cx="258" cy="100" r="3"/><circle cx="314" cy="52" r="4.5" fill="#f5d993"/>
+          </g>
+          <g fill="url(#gBar)">
+            <rect x="44" y="182" width="24" height="34" rx="4"/><rect x="88" y="166" width="24" height="50" rx="4"/>
+            <rect x="132" y="172" width="24" height="44" rx="4"/><rect x="176" y="148" width="24" height="68" rx="4"/>
+            <rect x="220" y="156" width="24" height="60" rx="4"/><rect x="264" y="132" width="24" height="84" rx="4"/>
+          </g>
+          <path d="M298 34l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM72 48l1.5 4.5 4.5 1.5-4.5 1.5-1.5 4.5-1.5-4.5L66 54l4.5-1.5z" fill="#f5d993" opacity="0.85"/>
+        </svg>
+      </figure>
+    </section>
+
+    <section class="grid" aria-label="Çalışma ilkeleri">
+      <article class="card">
+        <h2>Kapsam ve Veriler</h2>
+        <p>OAuth onayı ile yalnızca kullanıcının kendi hesabına ait temel profil bilgisi, video başlıkları ve temel video sayaçları yerel cihazda okunur.</p>
+      </article>
+      <article class="card">
+        <h2>Yerel Saklama Sınırı</h2>
+        <p>Yetki jetonları Windows DPAPI ile yerelde korunur. Yerel önbellek dosyaları şifrelenmeden JSON biçiminde tutulur. Bağlantı kesme ile önbellek temizleme ayrıdır.</p>
+      </article>
+      <article class="card">
+        <h2>İsteğe Bağlı Yayın İzni</h2>
+        <p>TikTok entegrasyonu test aşamasındadır. Yayın izni seçime bağlıdır. test sürümü TikTok’ta otomatik paylaşım yapmaz.</p>
+      </article>
+    </section>
+
+    <section class="card note">
+      <h2>Destek ve Geri Bildirim</h2>
+      <p>Sorular ve hata bildirimleri için <a href="https://github.com/acemideveloper/burc-kafasi-analytics/issues" rel="noopener noreferrer">GitHub Issues</a> sayfasını kullanabilirsiniz. Lütfen bildirimlerde kişisel veri, hesap bilgisi veya jeton paylaşmayın.</p>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span>Burç Kafası Analytics · Statik bilgilendirme sayfası</span>
+      <span><a href="./terms.html">Kullanım Koşulları</a> · <a href="./privacy.html">Gizlilik</a></span>
+    </div>
+  </footer>
+</body>
+</html>

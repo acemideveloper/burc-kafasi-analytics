@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gizlilik Politikası — Burç Kafası Analytics</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="./index.html">Burç Kafası <span class="gold">Analytics</span></a>
+      <nav class="nav" aria-label="Ana gezinme">
+        <a href="./index.html">Genel Bakış</a>
+        <a href="./terms.html">Kullanım Koşulları</a>
+        <a href="./privacy.html" aria-current="page">Gizlilik</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap prose">
+    <p class="eyebrow">Veri İşleme ve Yerel Sınırlar</p>
+    <h1>Gizlilik Politikası</h1>
+    <section class="card">
+      <h2>1. İşlenen Veri Türleri</h2>
+      <p>Kullanıcının açık OAuth onayıyla TikTok hesap kimliği, profil adı, hesap istatistikleri, video başlıkları, bağlantıları, yayın tarihleri ve izlenme, beğeni, paylaşım ve yorum sayıları yerel Windows cihazında işlenir. Bu veriler harici bir uygulama sunucusuna gönderilmez.</p>
+      <h2>2. Saklama Yöntemi</h2>
+      <p>OAuth erişim ve yenileme jetonları Windows DPAPI kullanılarak yerel kullanıcı hesabına bağlı biçimde saklanır. Analiz önbelleği ve taslak dosyaları yerel diskte silinene kadar şifrelenmeden tutulur.</p>
+      <h2>3. Bağlantıyı Kesme ve Önbellek Silme</h2>
+      <p>Bağlantı kesildiğinde yerel DPAPI jeton kaydı kaldırılır. TikTok önbelleğini de silmek için <code>python social.py disconnect tiktok --purge-snapshot</code> komutunu kullanın. Taslakları ve panel kopyalarını ayrıca silin.</p>
+      <h2>4. Statik Site ve GitHub Pages Kayıtları</h2>
+      <p>Bu bilgilendirme sitesi JavaScript, çerez veya harici izleyici içermez. Site GitHub Pages üzerinden sunulduğu için GitHub, hizmet güvenliği amacıyla ziyaretçi IP adresi ve temel erişim kayıtları tutabilir.</p>
+      <h2>5. İletişim</h2>
+      <p>Gizlilik ve destek talepleri için <a href="https://github.com/acemideveloper/burc-kafasi-analytics/issues" rel="noopener noreferrer">github.com/acemideveloper/burc-kafasi-analytics/issues</a> sayfasını kullanabilirsiniz. Lütfen herkese açık kayıtlara özel veri veya jeton yazmayın.</p>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap foot-row">
+      <span>Burç Kafası Analytics</span>
+      <span><a href="./index.html">Genel Bakış</a> · <a href="./terms.html">Kullanım Koşulları</a></span>
+    </div>
+  </footer>
+</body>
+</html>
